@@ -1,0 +1,67 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+
+.topnav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#026aa7;
+  padding:12px 25px;
+  color:white;
+}
+
+.logo{font-size:24px;font-weight:bold;}
+nav a{color:white;text-decoration:none;margin:0 8px;font-size:15px;}
+.btnArea{display:flex;align-items:center;}
+
+.loginBtn,.signupBtn{
+  border:none;
+  padding:5px 10px;
+  margin-left:6px;
+  border-radius:3px;
+  cursor:pointer;
+}
+
+.loginBtn{background:#fff;color:#026aa7;}
+.signupBtn{background:#005c8a;color:#fff;}
+.ham{display:none;font-size:25px;margin-left:10px;cursor:pointer;}
+
+/* hero */
+.heroSec{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  padding:40px 20px;
+  background:#eaf6ff;
+}
+.div1{flex:1;min-width:280px;padding:20px;}
+.div1 h1{font-size:32px;margin-bottom:10px;}
+.div1 p{font-size:16px;margin-bottom:20px;}
+.mainBtn{background:#026aa7;color:white;padding:10px 15px;border:none;border-radius:4px;cursor:pointer;}
+.div2{flex:1;min-width:280px;text-align:center;}
+.heroImg{width:80%;max-width:400px;border-radius:10px;}
+
+/* cards */
+.stuffArea{text-align:center;padding:40px 20px;background:#f5f6f7;}
+.stuffArea h2{margin-bottom:25px;}
+.cardsWrap{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.boxA{background:#fff;width:250px;padding:20px;border-radius:8px;box-shadow:0 0 5px rgba(0,0,0,0.1);}
+.boxA h3{margin-bottom:10px;color:#026aa7;}
+
+/* carousel */
+.slideArea{text-align:center;padding:40px 20px;}
+.sliderBox{max-width:500px;margin:auto;}
+.slide{display:none;background:#f4f4f4;padding:20px;border-radius:8px;}
+.slide.show{display:block;}
+
+/* footer */
+.footer{background:#026aa7;color:white;text-align:center;padding:10px;font-size:14px;}
+
+/* responsive */
+@media(max-width:768px){
+  nav{display:none;flex-direction:column;position:absolute;top:60px;right:10px;background:#026aa7;padding:10px;width:200px;}
+  nav a{padding:8px;border-bottom:1px solid rgba(255,255,255,0.2);}
+  nav.active{display:flex;}
+  .ham{display:block;}
+  .heroSec{flex-direction:column;}
+  .div1,.div2{text-align:center;}
+}
